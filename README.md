@@ -6,9 +6,6 @@ _The Ruby Programming Language for Contract / Transaction Scripts on the Blockch
 
 sruby is a subset of mruby that is a subset of "classic" ruby.
 
-
-For more see the [**Red Paper »**](https://github.com/s6ruby/redpaper)
-
 ---
 
 
